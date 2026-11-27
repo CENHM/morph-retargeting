@@ -1,0 +1,60 @@
+# AMASS SMPL+H G (gender-specific), in the requested dataset order.
+# Each comment names the requested dataset; the URL uses its official archive name.
+# Download page: https://amass.is.tue.mpg.de/download.php
+
+# HumanEva
+https://download.is.tue.mpg.de/download.php?domain=amass&resume=1&sfile=amass_per_dataset/smplh/gender_specific/mosh_results/HumanEva.tar.bz2
+
+# MPI_HDM05
+https://download.is.tue.mpg.de/download.php?domain=amass&resume=1&sfile=amass_per_dataset/smplh/gender_specific/mosh_results/HDM05.tar.bz2
+
+# SFU
+https://download.is.tue.mpg.de/download.php?domain=amass&resume=1&sfile=amass_per_dataset/smplh/gender_specific/mosh_results/SFU.tar.bz2
+
+# MPI_mosh
+https://download.is.tue.mpg.de/download.php?domain=amass&resume=1&sfile=amass_per_dataset/smplh/gender_specific/mosh_results/MoSh.tar.bz2
+
+# Transitions_mocap
+https://download.is.tue.mpg.de/download.php?domain=amass&resume=1&sfile=amass_per_dataset/smplh/gender_specific/mosh_results/Transitions.tar.bz2
+
+# SSM_synced
+https://download.is.tue.mpg.de/download.php?domain=amass&resume=1&sfile=amass_per_dataset/smplh/gender_specific/mosh_results/SSM.tar.bz2
+
+# CMU
+https://download.is.tue.mpg.de/download.php?domain=amass&resume=1&sfile=amass_per_dataset/smplh/gender_specific/mosh_results/CMU.tar.bz2
+
+# MPI_Limits
+https://download.is.tue.mpg.de/download.php?domain=amass&resume=1&sfile=amass_per_dataset/smplh/gender_specific/mosh_results/PosePrior.tar.bz2
+
+# TotalCapture
+https://download.is.tue.mpg.de/download.php?domain=amass&resume=1&sfile=amass_per_dataset/smplh/gender_specific/mosh_results/TotalCapture.tar.bz2
+
+# KIT
+https://download.is.tue.mpg.de/download.php?domain=amass&resume=1&sfile=amass_per_dataset/smplh/gender_specific/mosh_results/KIT.tar.bz2
+
+# EKUT
+https://download.is.tue.mpg.de/download.php?domain=amass&resume=1&sfile=amass_per_dataset/smplh/gender_specific/mosh_results/EKUT.tar.bz2
+
+# TCD_handMocap
+https://download.is.tue.mpg.de/download.php?domain=amass&resume=1&sfile=amass_per_dataset/smplh/gender_specific/mosh_results/TCDHands.tar.bz2
+
+# BMLhandball
+https://download.is.tue.mpg.de/download.php?domain=amass&resume=1&sfile=amass_per_dataset/smplh/gender_specific/mosh_results/BMLhandball.tar.bz2
+
+# DanceDB
+https://download.is.tue.mpg.de/download.php?domain=amass&resume=1&sfile=amass_per_dataset/smplh/gender_specific/mosh_results/DanceDB.tar.bz2
+
+# ACCAD
+https://download.is.tue.mpg.de/download.php?domain=amass&resume=1&sfile=amass_per_dataset/smplh/gender_specific/mosh_results/ACCAD.tar.bz2
+
+# BMLmovi
+https://download.is.tue.mpg.de/download.php?domain=amass&resume=1&sfile=amass_per_dataset/smplh/gender_specific/mosh_results/BMLmovi.tar.bz2
+
+# BioMotionLab_NTroje
+https://download.is.tue.mpg.de/download.php?domain=amass&resume=1&sfile=amass_per_dataset/smplh/gender_specific/mosh_results/BMLrub.tar.bz2
+
+# Eyes_Japan_Dataset
+https://download.is.tue.mpg.de/download.php?domain=amass&resume=1&sfile=amass_per_dataset/smplh/gender_specific/mosh_results/EyesJapanDataset.tar.bz2
+
+# DFaust_67
+https://download.is.tue.mpg.de/download.php?domain=amass&resume=1&sfile=amass_per_dataset/smplh/gender_specific/mosh_results/DFaust.tar.bz2

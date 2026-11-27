@@ -106,7 +106,7 @@ isaacsim_install_delta() {
     return
   fi
 
-  if ! python -c 'import isaacsim, torch' >/dev/null; then
+  if ! python -c 'import isaacsim, torch'; then
     echo "Isaac Sim and PyTorch must be available before installing the Holosoma delta."
     exit 1
   fi

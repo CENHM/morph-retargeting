@@ -1,0 +1,12 @@
+# AMASS SMPL+H G (gender-specific), in the requested dataset order.
+# Each comment names the requested dataset; the URL uses its official archive name.
+# Download page: https://amass.is.tue.mpg.de/download.php
+
+# ACCAD
+https://download.is.tue.mpg.de/download.php?domain=amass&resume=1&sfile=amass_per_dataset/smplh/gender_specific/mosh_results/ACCAD.tar.bz2
+
+# Transitions_mocap
+https://download.is.tue.mpg.de/download.php?domain=amass&resume=1&sfile=amass_per_dataset/smplh/gender_specific/mosh_results/Transitions.tar.bz2
+
+# HumanEva
+https://download.is.tue.mpg.de/download.php?domain=amass&resume=1&sfile=amass_per_dataset/smplh/gender_specific/mosh_results/HumanEva.tar.bz2
